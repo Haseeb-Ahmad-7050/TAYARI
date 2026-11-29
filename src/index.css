@@ -1,0 +1,89 @@
+:root {
+  --color-bg: #f9fafc;
+  --color-surface: #ffffff;
+  --color-border: #cfd6e0;
+  --color-active-bg: #edf5fc;
+  --color-text: #142130;
+  --color-primary: #1f5994;
+  --color-muted: #616e7d;
+  --color-success: #268c59;
+  --color-warning: #bf7d1a;
+
+  --radius-lg: 14px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-logo: 'Akaya Telivigala', cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Skeleton loading */
+.page-skeleton {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-border) 25%, var(--color-active-bg) 50%, var(--color-border) 75%);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s ease-in-out infinite;
+  border-radius: var(--radius-sm);
+}
+
+.skeleton--title {
+  height: 36px;
+  width: 40%;
+  border-radius: var(--radius-sm);
+}
+
+.skeleton--text {
+  height: 18px;
+  width: 80%;
+  border-radius: 4px;
+}
+
+.skeleton--card {
+  height: 120px;
+  width: 100%;
+  border-radius: var(--radius-lg);
+}
+
+@keyframes skeleton-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

@@ -1,0 +1,2176 @@
+{
+  "test_name": "UHS MDCAT 2025 Past Paper",
+  "paper_id": "D",
+  "total_questions": 180,
+  "duration_minutes": 180,
+  "negative_marking": false,
+  "subjects": {
+    "Biology": 81,
+    "Chemistry": 45,
+    "Physics": 36,
+    "English": 9,
+    "Logical Reasoning": 9
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "subject": "Biology",
+      "question_text": "Kidneys perform their osmoregulatory role under the effect of Antidiuretic Hormone, which type of urine is produced in this situation?",
+      "options": {
+        "a": "Hypotonicrine withecreased volume",
+        "b": "Hypotonicrine withncreased volume",
+        "c": "Hypertonicrine withecreased volume",
+        "d": "Hypertonicrine withncreased volume"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 2,
+      "subject": "Biology",
+      "question_text": "Which part of brain controls transition between sleeping and wakefulness?",
+      "options": {
+        "a": "Medullablongata",
+        "b": "Cerebellum",
+        "c": "Cerebrum",
+        "d": "Pons"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 3,
+      "subject": "Biology",
+      "question_text": "Which part of the brain contains central chemoreceptors that monitor CO levels in blood? 2",
+      "options": {
+        "a": "Pons",
+        "b": "Midbrain",
+        "c": "Hypothalamus",
+        "d": "Medullablongata"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 4,
+      "subject": "Biology",
+      "question_text": "Which component of a reflex arc connects the sensory neuron to the omotor neuron within the spinal cord?",
+      "options": {
+        "a": "Receptor",
+        "b": "Effector",
+        "c": "Muscle fiber",
+        "d": "Associative neuron"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 5,
+      "subject": "Biology",
+      "question_text": "The 9:3:3:1 ratio of law of independent assortment can be affected by",
+      "options": {
+        "a": "Geneticrift",
+        "b": "Smallopulation",
+        "c": "Gene linkage",
+        "d": "Geneuplication"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 6,
+      "subject": "Biology",
+      "question_text": "Best description of the process of crossing over during meiosis:",
+      "options": {
+        "a": "Duplicationfhromosome",
+        "b": "Exchangefenesetween non-sisterhromatids",
+        "c": "Movementfhromosomeoppositeoles",
+        "d": "Separationfisterhromatids"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 7,
+      "subject": "Biology",
+      "question_text": "Total number of linkage gcroups in a normal human is:",
+      "options": {
+        "a": "02",
+        "b": "23",
+        "c": "46",
+        "d": "92"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 8,
+      "subject": "Biology",
+      "question_text": "Nissl granule is a specialized structure in neuron formed by modification of:",
+      "options": {
+        "a": "Golgiodies & Smooth ER",
+        "b": "Peroxisome & Mitochondria",
+        "c": "Lysosome & Vacuole",
+        "d": "Ribosome & Rough ER"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 9,
+      "subject": "Biology",
+      "question_text": "What is the function of a centromere?",
+      "options": {
+        "a": "Torotecthendsfhromosomes",
+        "b": "To holdisterhromatidsogether",
+        "c": "Toarryeneticnformation",
+        "d": "Tonitiate DNA replication"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 10,
+      "subject": "Biology",
+      "question_text": "All are the functions of lysosome EXCEPT:",
+      "options": {
+        "a": "Intraellularigestion",
+        "b": "Removalfhe waste",
+        "c": "Autophagy",
+        "d": "Lipidynthesis"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 11,
+      "subject": "Biology",
+      "question_text": "The first consequence of lymphatic blockage in tissues is:",
+      "options": {
+        "a": "Deficiencyfxygen",
+        "b": "Lossf nerveignals",
+        "c": "Dropnloodressure",
+        "d": "Excess fluidccumulationnissue"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 12,
+      "subject": "Biology",
+      "question_text": "Which of the following is the auditory relay Centre and Centre that controls reflex movement of eyes?",
+      "options": {
+        "a": "Forebrain",
+        "b": "Cerebellum",
+        "c": "Midbrain",
+        "d": "Cerebellum"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 13,
+      "subject": "Biology",
+      "question_text": "Which of the following is the correct pathway of nerve impulse?",
+      "options": {
+        "a": "Receptors -> CNS -> Effectors",
+        "b": "Effectors -> Receptors -> CNS",
+        "c": "CNS -> Effectors -> Receptors",
+        "d": "Effectors -> CNS -> Receptors"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 14,
+      "subject": "Biology",
+      "question_text": "The neurotransmitters are secreted by the neuron from:",
+      "options": {
+        "a": "Axonnds",
+        "b": "Dendritend",
+        "c": "Nissl'sranules",
+        "d": "Cellody"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 15,
+      "subject": "Biology",
+      "question_text": "Hippocampus plays an important role in the:",
+      "options": {
+        "a": "Formationfhort-termemory",
+        "b": "Formationfmagen retina",
+        "c": "Formationf long-termemory",
+        "d": "Formationfmotions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 16,
+      "subject": "Biology",
+      "question_text": "Enzymes activity decreases at very low or high pH because:",
+      "options": {
+        "a": "Substrateoncentrationncreases",
+        "b": "Enzymesecomeenatured",
+        "c": "Product formationncreases",
+        "d": "Temperatureecomesonstant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 17,
+      "subject": "Biology",
+      "question_text": "The complementary base pairing in DNA is important because it:",
+      "options": {
+        "a": "Maintainsheertiarytructurefnzymes",
+        "b": "Providesnergy forllelletabolism",
+        "c": "Enablesroteino foldroperly",
+        "d": "Allows DNActseneticlueprinturing replication"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 18,
+      "subject": "Biology",
+      "question_text": "A mature duplicated chromosome consists of:",
+      "options": {
+        "a": "Twodenticalouble helical DNAolecules",
+        "b": "Twoifferentouble helical DNAolgecules",
+        "c": "Aouble helical DNAoleculeisttributednothhromatids",
+        "d": "Histonehains wrappedroaund DNAore"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 19,
+      "subject": "Biology",
+      "question_text": "The most primitive respiratory process occurring in a living cell is:",
+      "options": {
+        "a": "Lacticcid fermentation",
+        "b": "Alcoholic fermentation",
+        "c": "Glycolymsis",
+        "d": "Krebs'sycle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 20,
+      "subject": "Biology",
+      "question_text": "Receive, retain and nourish a fertilized ovum is the main function of:",
+      "options": {
+        "a": "Cervix",
+        "b": "Uterus",
+        "c": "Ovary",
+        "d": "Oviduct"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 21,
+      "subject": "Biology",
+      "question_text": "The primary function of larynx is:",
+      "options": {
+        "a": "Humidifyingir",
+        "b": "Filteringust",
+        "c": "Gaseousxchange",
+        "d": "Voiceroduction"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 22,
+      "subject": "Biology",
+      "question_text": "During menstrual cycle, luteinizing hormone (LH) is secreted due to:",
+      "options": {
+        "a": "Decreasen Estrogen",
+        "b": "Decreasen FSH",
+        "c": "Increasen FSH",
+        "d": "Environmentalffect"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 23,
+      "subject": "Biology",
+      "question_text": "Left and right cerebral hemispheres are connected with each other by:",
+      "options": {
+        "a": "Corpus luteum",
+        "b": "Corpusallosum",
+        "c": "Aandfendrites",
+        "d": "Dorsalnd ventral nerve roots"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 24,
+      "subject": "Biology",
+      "question_text": "Which is the common feature between cardiac and smooth muscles?",
+      "options": {
+        "a": "Voluntary",
+        "b": "Involuntary",
+        "c": "Branched",
+        "d": "Unbranched"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 25,
+      "subject": "Biology",
+      "question_text": "The joints which cause rotational movements are",
+      "options": {
+        "a": "Hinge",
+        "b": "Ballnd Socket",
+        "c": "Cartilage",
+        "d": "Sutures"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 26,
+      "subject": "Biology",
+      "question_text": "Self-fertilization in plants through successive generations can lead to the development of:",
+      "options": {
+        "a": "Hybridreedsflants",
+        "b": "Variationsnomingeneration",
+        "c": "Truereedinglants",
+        "d": "Adaptation withheirnvironment"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 27,
+      "subject": "Biology",
+      "question_text": "Which part of the neuron typically receives incoming signals from other neurons?",
+      "options": {
+        "a": "Axon",
+        "b": "Dendrites",
+        "c": "Myelinheath",
+        "d": "Synapticnob"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 28,
+      "subject": "Biology",
+      "question_text": "Why thick filaments are unable to bind with thin filament in a relaxed muscle fiber?",
+      "options": {
+        "a": "Actinlocksheyosinindingite",
+        "b": "Tropomyosinlocksheyosinindingite",
+        "c": "Troponinlocksheyosinindingite",
+        "d": "Tropomyosinlocksheroponinindingite"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 29,
+      "subject": "Biology",
+      "question_text": "Which of the following best highlights the importance of proteins in immunity?",
+      "options": {
+        "a": "Theycts receptorsfathogens",
+        "b": "Theyre longermnergy reserves",
+        "c": "Theyctsntibodies",
+        "d": "They.ctsechanicalarrier forathogens"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 30,
+      "subject": "Biology",
+      "question_text": "The secondary structure of proteins is stabilized by:",
+      "options": {
+        "a": "Ioniconds",
+        "b": "Hydrogenonds",
+        "c": "Disulfideridges",
+        "d": "Hydrophobicxclusion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 31,
+      "subject": "Biology",
+      "question_text": "The following is an example of a globular. protein:",
+      "options": {
+        "a": "Keratin",
+        "b": "Collagen",
+        "c": "Hemoglobin",
+        "d": "Histone"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 32,
+      "subject": "Biology",
+      "question_text": "The process of osmoregulation refers to:",
+      "options": {
+        "a": "The filtrationfloodo removeetabolic waste",
+        "b": "The regulationfolutend waterovementetweennrganismndtsnvironment",
+        "c": "Thereationfnsmoticradientnheidneyedulla",
+        "d": "Theecretionf hormoneshatontrolloodlasma"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 33,
+      "subject": "Biology",
+      "question_text": "A baby girl is born with hemophilia, which is an X-linked recessive disorder. What are the most likely genotypes of her parents?",
+      "options": {
+        "a": "Theothersarrierndhe fathers normal",
+        "b": "Theothers hemophiliacndhe fathers normal",
+        "c": "Theothersarrierndhe fathers hemophiliac",
+        "d": "Bothre normal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 34,
+      "subject": "Biology",
+      "question_text": "Identify the most appropriate function of chromosomes",
+      "options": {
+        "a": "Energyroductionndtorage",
+        "b": "Proteinynthesisnd regulation",
+        "c": "Storagefeneticnformation",
+        "d": "Lipidetabolismndransport"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 35,
+      "subject": "Biology",
+      "question_text": "Enzymes belong to which class of biomolecules?",
+      "options": {
+        "a": "Carbohydrates",
+        "b": "Lipids",
+        "c": "Proteins",
+        "d": "Nucleiccids"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 36,
+      "subject": "Biology",
+      "question_text": "__________ arranges the DNA into the chromosomes in a eukaryotic cell.",
+      "options": {
+        "a": "Hormones",
+        "b": "Elastin",
+        "c": "Histone",
+        "d": "Nucleosome"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 37,
+      "subject": "Biology",
+      "question_text": "The function of nucleolus is to make:",
+      "options": {
+        "a": "rDNA",
+        "b": "Lysosomes",
+        "c": "Ribosomes",
+        "d": "Chromosomes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 38,
+      "subject": "Biology",
+      "question_text": "Which of the following blood vessels have lowest blood velocity with correct reason for low blood velocity?",
+      "options": {
+        "a": "Arteries: Dueohick walls",
+        "b": "Capillaries:ueo highestverallross-sectionalrea",
+        "c": "Veins:ueolood flowgainstheravity",
+        "d": "Capillaries: Dueowo-waylood flownapillaries"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 39,
+      "subject": "Biology",
+      "question_text": "An active athlete has more stamina of running compared to an officer of same age with physically inactive lifestyle. Which of the following organelles has greatly increased in the muscle cells of athlete?",
+      "options": {
+        "a": "Nucleus",
+        "b": "Mitochondria",
+        "c": "Golgi bodies",
+        "d": "Smooth endoplasmic reticulum (SER)"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 40,
+      "subject": "Biology",
+      "question_text": "Once an action potential reaches the membrane of a skeletal muscleo fiber, what is the first event that occurs in the contraction process?",
+      "options": {
+        "a": "Actinndyosin formross-bridge",
+        "b": "Calciumsumpedackntohearcoplasmic reticulum",
+        "c": "Calciums released fromhearcoplasmic reticulum",
+        "d": "ATPs hydrolyzedyroponin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 41,
+      "subject": "Biology",
+      "question_text": "The pubic symphysis is a slightly moveable joint joined by which of the following tissue?",
+      "options": {
+        "a": "Elasticartilage",
+        "b": "Fibrocartilage",
+        "c": "Costalartilage",
+        "d": "Articularartilage"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 42,
+      "subject": "Biology",
+      "question_text": "In a pea plant seed color is determined by two alleles: Y (Yellow, dominant) and y (green, recessive). Which parental cross wouldc most likely result in offspring showing a 1:1 ratio of yellow to green seeds?",
+      "options": {
+        "a": "Yy x YY",
+        "b": "Yy x yy",
+        "c": "Yy x Yy",
+        "d": "YY x yy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 43,
+      "subject": "Biology",
+      "question_text": "Mendel crossed a plant with round yellow seeds (RRYY) and a plant with wrinkled green seeds (rryy), what was the phenotype of all F offspring? 1",
+      "options": {
+        "a": "All roundreen",
+        "b": "All round yellow",
+        "c": "All wrinkled yellow",
+        "d": "All wrinkledreen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 44,
+      "subject": "Biology",
+      "question_text": "In a normal 28 days menstrual cycle when would you expect the LH surge to occur?",
+      "options": {
+        "a": "Days 7-10",
+        "b": "Days 11-14",
+        "c": "Days 15-18",
+        "d": "Days 19-22"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 45,
+      "subject": "Biology",
+      "question_text": "Which property of water helps in moderating Earth's climate and maintaining stable temperature in aquatic environment?",
+      "options": {
+        "a": "Low viscosity",
+        "b": "Highpecific heatapacity",
+        "c": "Highurfaceension",
+        "d": "Higholarity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 46,
+      "subject": "Biology",
+      "question_text": "Effect of increased substrate concentration on enzyme activity:",
+      "options": {
+        "a": "Decreasehe ratef reaction",
+        "b": "Increasehe reaction ratentilllctiveitesreaturated",
+        "c": "Have noffectnhe reaction rate",
+        "d": "Increasehe ratef reactionntraightiagonal line"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 47,
+      "subject": "Biology",
+      "question_text": "An oligosaccharide is made up of at least:",
+      "options": {
+        "a": "twoaccharidenits",
+        "b": "tenaccharidenits",
+        "c": "threeoenaccharidenits",
+        "d": "morehanenaccharidenits"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 48,
+      "subject": "Biology",
+      "question_text": "Which statement best explains the difference between humoral and cell mediated immune response?",
+      "options": {
+        "a": "Humoralmmunitynvolves B-Lymphocytesndellediatedmmunitynvolves T-Lymphocytes",
+        "b": "Humoralmmunityestroys virusesndellediatedmmunityestroysacteria",
+        "c": "Humoralmmunityspecificndellediatedmmunitys nonspecific",
+        "d": "Humoralmmunitysesntibodiesndellediatedmmunityoes notnvolvemmuneells"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 49,
+      "subject": "Biology",
+      "question_text": "Which of the following is the correct higher (left) to lower (right) sequence of molecules with respect to their amount in the cell?",
+      "options": {
+        "a": "DNA -> rRNA ->RNA ->RNA",
+        "b": "rRNA ->RNA ->RNA -> DNA",
+        "c": "mRNA ->RNA -> rRNA -> DNA",
+        "d": "DNA ->RNA ->RNA -> rRNA"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 50,
+      "subject": "Biology",
+      "question_text": "A person in hot weather is unable to maintain body temperature. Which physiological process has failed?",
+      "options": {
+        "a": "Vasodilation &weating",
+        "b": "Vasoconstriction",
+        "c": "Shivering",
+        "d": "Reninecretion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 51,
+      "subject": "Biology",
+      "question_text": "The main idea in Darwin's Theory of \"Origin of speciesm by natural selection\" is:",
+      "options": {
+        "a": "Inheritancefcquiredraits",
+        "b": "Usendisusefrgans",
+        "c": "Species neverhange",
+        "d": "Evolutionccurshroughradualccumulationfdaptationhroughuccessiveenerations"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 52,
+      "subject": "Biology",
+      "question_text": "Which of the following is a key feature of RNA?",
+      "options": {
+        "a": "Deoxyribosendhymine",
+        "b": "Doubletrandedndhymine",
+        "c": "Ribosendracil",
+        "d": "Ribosendhymine"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 53,
+      "subject": "Biology",
+      "question_text": "Which of the following types of RNA makeup the largest proportion of total cellular RNA?",
+      "options": {
+        "a": "Messenger RNA",
+        "b": "Ribosomal RNA",
+        "c": "Transfer RNA",
+        "d": "Catalytic RNA (ribozyme)"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 54,
+      "subject": "Biology",
+      "question_text": "The bacterium Treponema pallidum is responsible for which sexually transmitted disease?",
+      "options": {
+        "a": "Syphilis",
+        "b": "Chlamydia",
+        "c": "Gonorrhea",
+        "d": "Genital herpes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 55,
+      "subject": "Biology",
+      "question_text": "Tissue fluid in a lymphatic system is called as:",
+      "options": {
+        "a": "Plasma",
+        "b": "Matrix",
+        "c": "Lymph",
+        "d": "Blood"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 56,
+      "subject": "Biology",
+      "question_text": "Which one of the following biomolecules is a polymer/polysaccharide?",
+      "options": {
+        "a": "Sucrose",
+        "b": "Pentose",
+        "c": "Lactose",
+        "d": "Glycogen"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 57,
+      "subject": "Biology",
+      "question_text": "Olfactory receptors are the type of:",
+      "options": {
+        "a": "photoreceptors",
+        "b": "mechanoreceptors",
+        "c": "thermoreceptors",
+        "d": "chemoreceptors"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 58,
+      "subject": "Biology",
+      "question_text": "Which of the following organisms eliminate nitrogenous waste mainly in the form of uric acid?",
+      "options": {
+        "a": "Freshwater Fish",
+        "b": "Amphibians",
+        "c": "Birds",
+        "d": "Mammals"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 59,
+      "subject": "Biology",
+      "question_text": "Which of the following cells possess Nissl's granules?",
+      "options": {
+        "a": "Nerveells",
+        "b": "WBC",
+        "c": "RBC",
+        "d": "Platelets"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 60,
+      "subject": "Biology",
+      "question_text": "Which part of human brain is involved in maintaining the posture and balance of the body?",
+      "options": {
+        "a": "Cerebrum",
+        "b": "Cerebellum",
+        "c": "Hypothalamus",
+        "d": "Medullablongata"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 61,
+      "subject": "Biology",
+      "question_text": "Arthritis is:",
+      "options": {
+        "a": "Inflammationf joints",
+        "b": "Herniationfntervertebralisc",
+        "c": "Fusionf vertebral joint",
+        "d": "Tinglinglonghe lengthf legs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 62,
+      "subject": "Biology",
+      "question_text": "Which type of joint is present in pubis?",
+      "options": {
+        "a": "Fibrous joints",
+        "b": "Immoveable joints",
+        "c": "Cartilaginous joints",
+        "d": "Freelyoveable joints"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 63,
+      "subject": "Biology",
+      "question_text": "Which type of neurons stimulate muscles to contract in a reflex arc?o",
+      "options": {
+        "a": "Motor neurons",
+        "b": "Sensoryc neurons",
+        "c": "Interneurons",
+        "d": "Afferent neurons"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 64,
+      "subject": "Biology",
+      "question_text": "Which of the following statements best compares cell division in prokaryotic and eukaryotic cells?",
+      "options": {
+        "a": "Eukaryotesivideyudding;rokaryotesyitosis",
+        "b": "Eukaryotesseinary fission;rokaryotesyeiiosis",
+        "c": "Eukaryotesivideyitosis;rokaryotesyinary fission",
+        "d": "Bothseitosisyellivision"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 65,
+      "subject": "Biology",
+      "question_text": "Which of the following best describes \"acquired characteristics\" according to Lamarckism?",
+      "options": {
+        "a": "Traitsausedyutation",
+        "b": "Traitsnherited fromarents",
+        "c": "Traitsevelopedyserisuse",
+        "d": "Traitselectedy nature"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 66,
+      "subject": "Biology",
+      "question_text": "According to Lock and Key model, the active site is regarded as:",
+      "options": {
+        "a": "Rigidndpecific",
+        "b": "Flexiblendpecific",
+        "c": "Rigidnd nonpecific",
+        "d": "Flexiblend nonpecific"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 67,
+      "subject": "Biology",
+      "question_text": "Peptide bonds are important in protein because they:",
+      "options": {
+        "a": "Affectolubility",
+        "b": "Hold R-groups",
+        "c": "Linkminocid",
+        "d": "Helpn releasingxygen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 68,
+      "subject": "Biology",
+      "question_text": "Why are retroviruses placed in a separate class of RNA viruses?",
+      "options": {
+        "a": "Theylwaysnfectnimalellsnly",
+        "b": "Their RNActsirectlysRNA",
+        "c": "They lackroteinoats",
+        "d": "Theyse reverseranscriptaseoake DNA from RNA"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 69,
+      "subject": "Biology",
+      "question_text": "Reversible inhibitors differ from irreversible inhibitors because they:",
+      "options": {
+        "a": "Bindermanentlyndannote removed",
+        "b": "Bindemporarilyndane removed",
+        "c": "Permanentlynactivatehenzyme",
+        "d": "Changenzymetructureermanently"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 70,
+      "subject": "Biology",
+      "question_text": "Which is an enzyme activator secreted by the intestinal glands:",
+      "options": {
+        "a": "Amylase",
+        "b": "Pepsinogens",
+        "c": "Enterokinase",
+        "d": "Lipase"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 71,
+      "subject": "Biology",
+      "question_text": "In which of the following combination, both components have hyaline cartilage?",
+      "options": {
+        "a": "Epiglottis &ntervertebralisc",
+        "b": "Trachea &ntervertebralisc",
+        "c": "Nose &inna",
+        "d": "Nose &rachea"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 72,
+      "subject": "Biology",
+      "question_text": "According to Lamarck, the evolution of long necks in giraffes is explained by:",
+      "options": {
+        "a": "Naturalelection",
+        "b": "Geneticutation",
+        "c": "Survivalfhe fittest",
+        "d": "Stretchingf necksverenerations"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 73,
+      "subject": "Biology",
+      "question_text": "The process of spermatogenesis occurs in which part of the male reproductive system?",
+      "options": {
+        "a": "Seminiferousubules",
+        "b": "Vaseferens",
+        "c": "Scrotum",
+        "d": "Epididymis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 74,
+      "subject": "Biology",
+      "question_text": "Which layer of uterus nourishes the embryo after implantation?",
+      "options": {
+        "a": "Cervicalpithelium",
+        "b": "Myometrium",
+        "c": "Endometrium",
+        "d": "Perimetrium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 75,
+      "subject": "Biology",
+      "question_text": "The main role of mRNA during protein synthesis is to:",
+      "options": {
+        "a": "Carryeneticnformation forroteinynthesis",
+        "b": "Stabilize ribosome",
+        "c": "Deliverminocids",
+        "d": "Provide.latform forroteinsynthesis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 76,
+      "subject": "Biology",
+      "question_text": "Glycoproteins are formed as a result of the combination of:",
+      "options": {
+        "a": "Lipidsndroteins",
+        "b": "Carbohydratesndroteins",
+        "c": "Nucleiccidndroteins",
+        "d": "Fattycidsndarbohydrates"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 77,
+      "subject": "Biology",
+      "question_text": "A student observed a boundary in both p.lant and animal cells that controls entry and exit of substances. s Which of the following structures is likely being observed?",
+      "options": {
+        "a": "Mitochondria",
+        "b": "Golgipparatus",
+        "c": "Plasmaembrane",
+        "d": "Cell wall"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 78,
+      "subject": "Biology",
+      "question_text": "If a normal personm marries with colour blind female what will be the possibility of normal male child:",
+      "options": {
+        "a": "0%",
+        "b": "25%",
+        "c": "50%",
+        "d": "75%"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 79,
+      "subject": "Biology",
+      "question_text": "Which of the following characters is shared by both skeletal and cardiac muscles?",
+      "options": {
+        "a": "Presenceftriation",
+        "b": "Involuntaryontrol",
+        "c": "Multinucleated fibers",
+        "d": "Intercalatediscs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 80,
+      "subject": "Biology",
+      "question_text": "Which of the following muscle types are involuntary in action?",
+      "options": {
+        "a": "Skeletalndmooth",
+        "b": "Skeletalndardiac",
+        "c": "Cardiacndmooth",
+        "d": "Smoothusclenly"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 81,
+      "subject": "Biology",
+      "question_text": "In which of the following combinations, both components have non-striated muscle fibers?",
+      "options": {
+        "a": "Intestine &iceps",
+        "b": "Intestine &lood vessels",
+        "c": "Heart & lungs",
+        "d": "Stomach & heart"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 82,
+      "subject": "Chemistry",
+      "question_text": "Value of R gas constant in J mol K is",
+      "options": {
+        "a": "8.314",
+        "b": "62.4",
+        "c": "0.821",
+        "d": "62400"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 83,
+      "subject": "Chemistry",
+      "question_text": "Which of the following best explains why phenol reacts with aqueous NaOH, but alcohols do not?",
+      "options": {
+        "a": "Phenol has loweroilingointhanlcohol",
+        "b": "Alcoholsontaintrong O-Hondhatannoterokeny weakases",
+        "c": "Phenol form hydrogenondinghat facilitatesonization",
+        "d": "Phenols weaklycidicueo resonancetabilizationfhenoxideon"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 84,
+      "subject": "Chemistry",
+      "question_text": "In propene pi-bond is formed by sideway overlap of:",
+      "options": {
+        "a": "s-orbitals",
+        "b": "p-orbitals 3 2",
+        "c": "sp hybridrbitals",
+        "d": "sp hybridrbitals"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 85,
+      "subject": "Chemistry",
+      "question_text": "An enzyme used to decompose the lipids into fatty acids in our alimentary canal is",
+      "options": {
+        "a": "Amylase",
+        "b": "Protease",
+        "c": "Lipase",
+        "d": "eUrease"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 86,
+      "subject": "Chemistry",
+      "question_text": "Molecules having one lone pair and three bond pairs have geometrical shape",
+      "options": {
+        "a": "Bentrngular",
+        "b": "Trigonal",
+        "c": "Trigonalyramidal",
+        "d": "Trigonallanar"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 87,
+      "subject": "Chemistry",
+      "question_text": "Conversion of dihaloalkane into alkyne does not involve",
+      "options": {
+        "a": "Addition",
+        "b": "Elimination",
+        "c": "Base",
+        "d": "Heat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 88,
+      "subject": "Chemistry",
+      "question_text": "Majority of reactionds taking place at ordinary temperatures with nnH are",
+      "options": {
+        "a": "Endothermic",
+        "b": "Exothermic",
+        "c": "Thermallynstable",
+        "d": "Reversible"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 89,
+      "subject": "Chemistry",
+      "question_text": "Which one of the following is a coinage metal",
+      "options": {
+        "a": "Pd",
+        "b": "Cu",
+        "c": "Cd",
+        "d": "Hg"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 90,
+      "subject": "Chemistry",
+      "question_text": "Consider the given balanced chemical equation: 2H + O -> 2H O. If 4 g of H reacts with 32 g of O to 2 2 2 2 2 produce 28 g of H O, what is the percentage yield of the reaction? (Molar mass of H = 2 g/mol, O = 32 g/mol 2 2 2 and H O = 18 g/mol) 2",
+      "options": {
+        "a": "63.6%",
+        "b": "77.8%",
+        "c": "87.5%",
+        "d": "92.5%"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 91,
+      "subject": "Chemistry",
+      "question_text": "Amount of energy needed to weaken the existing bonds to an extent that can be broken through collision is called:",
+      "options": {
+        "a": "Bondnergy",
+        "b": "Activationnergy",
+        "c": "Averagenergy",
+        "d": "Enthalpy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 92,
+      "subject": "Chemistry",
+      "question_text": "Oxidation numbers of X, Y, Z are +6, -2 and -1 respectively. Possible molecular formula when atoms combine:",
+      "options": {
+        "a": "X YZ",
+        "b": "XY Z 2 2 2",
+        "c": "XYZ",
+        "d": "XY Z 2 2"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 93,
+      "subject": "Chemistry",
+      "question_text": "Which set of quantum numbers is not allowed for an electron?",
+      "options": {
+        "a": "n=2, l=1,=0,=+1/2",
+        "b": "n=3, l=0,=0,=-1/2",
+        "c": "n=2, l=2,=1,=+1/2",
+        "d": "n=1, l=0,=0,=+1/2"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 94,
+      "subject": "Chemistry",
+      "question_text": "2A + B -> 3C + D. Which of the following does not express the reaction rate?",
+      "options": {
+        "a": "-d[B]/dt",
+        "b": "d[D]/dt",
+        "c": "-1/2[A]/dt",
+        "d": "-1/3[C]/dt +1 +2 +1"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 95,
+      "subject": "Chemistry",
+      "question_text": "The order of ease of reduction of H , Cu and Ag : +1 +2 + +1 + +2",
+      "options": {
+        "a": "H > Cu > Ag",
+        "b": "H > Ag > Cu + +2 +1 +1 +2 +",
+        "c": "Ag > Cu > H",
+        "d": "H > Cu > Ag"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 96,
+      "subject": "Chemistry",
+      "question_text": "Acetaldehyde undergoes oxidation to produce acetic acid. In this reaction the oxidizing agent used is:",
+      "options": {
+        "a": "HI",
+        "b": "LiAlH 4",
+        "c": "K Cr O",
+        "d": "NaBH 2 2 7 4"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 97,
+      "subject": "Chemistry",
+      "question_text": "Which one of the following has higher vapour pressure?",
+      "options": {
+        "a": "Acetone",
+        "b": "Acetaldehyde",
+        "c": "Isopentane",
+        "d": "Benzen.e"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 98,
+      "subject": "Chemistry",
+      "question_text": "Terminal alkynes show acidic character due to:",
+      "options": {
+        "a": "Terminalarbontomsrep hybridized",
+        "b": "Terminalarbontomsrep 2 hybridized 3",
+        "c": "Terminalarbontomsrep hybridized",
+        "d": "Terminalarbontomshow hydrogenonding"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 99,
+      "subject": "Chemistry",
+      "question_text": "Fischer esterification is which type of rea.ction:",
+      "options": {
+        "a": "Condensation",
+        "b": "Substitution",
+        "c": "Elimination",
+        "d": "Dehydrogenation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 100,
+      "subject": "Chemistry",
+      "question_text": "Shape of orbital is determined by quantum number:",
+      "options": {
+        "a": "n",
+        "b": "l",
+        "c": "m",
+        "d": "s"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 101,
+      "subject": "Chemistry",
+      "question_text": "The theories which explain the formation of sigma and pi bond are EXCEPT:",
+      "options": {
+        "a": "MOT",
+        "b": "VBT",
+        "c": "VSEPR",
+        "d": "CFT"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 102,
+      "subject": "Chemistry",
+      "question_text": "The value of Planck's constant is: -30 -32",
+      "options": {
+        "a": "6.6262x10 J.sec",
+        "b": "6.6262x10 J.sec +34 -34",
+        "c": "6.6262x10 J.sec",
+        "d": "6.6262x10 J.sec"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 103,
+      "subject": "Chemistry",
+      "question_text": "Final equation for the representation of rate of reaction in term of concentration is called",
+      "options": {
+        "a": "Rate law",
+        "b": "Rateonstant",
+        "c": "Reaction rate",
+        "d": "Reactionrder"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 104,
+      "subject": "Chemistry",
+      "question_text": "Poly vinyl chloride (PVC) is the type of:",
+      "options": {
+        "a": "Homopolymer",
+        "b": "Thermosettingolymer",
+        "c": "Thermoplasticolymer",
+        "d": "Copolymer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 105,
+      "subject": "Chemistry",
+      "question_text": "Which of the following is true about pressure for an ideal gas at -273ÃƒÂ¯Ã‚Â¿Ã‚Â½C?",
+      "options": {
+        "a": "P = 1tm",
+        "b": "P = 2tm",
+        "c": "P = 3tm",
+        "d": "P = 0tm"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 106,
+      "subject": "Chemistry",
+      "question_text": "Which of the following is basic buffer?",
+      "options": {
+        "a": "NH OH/NH Cl",
+        "b": "NaOH/NaCl 4 4",
+        "c": "NaOH/HCl",
+        "d": "H CO /NaHCO 2 3 3 +"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 107,
+      "subject": "Chemistry",
+      "question_text": "What happens when H is added to ammonium hydroxide and ammonium chloride buffer?",
+      "options": {
+        "a": "Moremmonium hydroxides formed",
+        "b": "Reaction willove reverse",
+        "c": "Reaction willove forward",
+        "d": "Noffectnquilibrium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 108,
+      "subject": "Chemistry",
+      "question_text": "What is general requirement for free radical substitution reaction of ethane and halogen?",
+      "options": {
+        "a": "Lowressure",
+        "b": "Lowemperature",
+        "c": "Highressure",
+        "d": "Heatnd UV light"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 109,
+      "subject": "Chemistry",
+      "question_text": "Which one of the following is not a characteristic of benzene?",
+      "options": {
+        "a": "Aromaticity",
+        "b": "Stability",
+        "c": "To follow Huckel rule",
+        "d": "High reactivity"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 110,
+      "subject": "Chemistry",
+      "question_text": "Correct arrangement of orbital according to size of hybridized orbitoals? 2 3 3 2",
+      "options": {
+        "a": "sp >p >p",
+        "b": "sp >pc >p 2 3 3 2",
+        "c": "sp >p >p",
+        "d": "sp >p >p"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 111,
+      "subject": "Chemistry",
+      "question_text": "Consider the equation H + O -> H O. What volume of hydrogen gas is required to produce 1 mol of 2 2 2 water at standard temperature & pressure? d 3 3",
+      "options": {
+        "a": "11.2m",
+        "b": "22.4m 3 3",
+        "c": "10m",
+        "d": "58m"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 112,
+      "subject": "Chemistry",
+      "question_text": "A chemical reaction has a theoretical yield of 25 g, but only 20 g of product was obtained. What is the percentage yield of the reaction?",
+      "options": {
+        "a": "20%",
+        "b": "25%",
+        "c": "45%",
+        "d": "80%"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 113,
+      "subject": "Chemistry",
+      "question_text": "Which of the following situations most clearly demonstrates a key characteristic of a redox reaction?",
+      "options": {
+        "a": "Wateroilingoteam",
+        "b": "Hydrogenas reacting withhlorineo form hydrogenhlorideas",
+        "c": "Sodiumhlorideissolvingn water",
+        "d": "Ethanolvaporatingt roomemperature"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 114,
+      "subject": "Chemistry",
+      "question_text": "If 100 kJ of heat is absorbed by the system and 40 kJ of work is done on the system, what is the change of internal energy?",
+      "options": {
+        "a": "-60J",
+        "b": "+60J",
+        "c": "-140J",
+        "d": "+140J 3+"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 115,
+      "subject": "Chemistry",
+      "question_text": "Number of unpaired electrons present in the ground state of Fe are (Atomic number of Fe = 26).",
+      "options": {
+        "a": "Three",
+        "b": "Four",
+        "c": "Five",
+        "d": "Six"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 116,
+      "subject": "Chemistry",
+      "question_text": "If % yield and actual yield is 80 and 20 g respectively, what will be theoretical yield?",
+      "options": {
+        "a": "20",
+        "b": "25",
+        "c": "30",
+        "d": "40"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 117,
+      "subject": "Chemistry",
+      "question_text": "Which of the following best identifies the redox reaction:",
+      "options": {
+        "a": "Transferfroton",
+        "b": "Transferflectron",
+        "c": "Absorptionf light",
+        "d": "Exchangefons"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 118,
+      "subject": "Chemistry",
+      "question_text": "Methanol is produced by reduction of",
+      "options": {
+        "a": "Formaldehyde",
+        "b": "Acetaldehyde",
+        "c": "Propanal",
+        "d": "Propanone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 119,
+      "subject": "Chemistry",
+      "question_text": "IUPAC name of (CH ) CCH Br is 3 3 2",
+      "options": {
+        "a": "1-bromopentane",
+        "b": "1-bromo-2,2,2-trimethylethane",
+        "c": "1-bromo-2,2-dimethylpropane",
+        "d": "2-bromopentane"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 120,
+      "subject": "Chemistry",
+      "question_text": "Which one shows anisotropic behavior?",
+      "options": {
+        "a": "Wood",
+        "b": "Gemstone",
+        "c": "Coke",
+        "d": "Graphite"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 121,
+      "subject": "Chemistry",
+      "question_text": "In a unit cell of a crystal lattice the angle n is between faces:",
+      "options": {
+        "a": "and",
+        "b": "bnd",
+        "c": "cnd",
+        "d": "Notpecified"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 122,
+      "subject": "Chemistry",
+      "question_text": "Pick the crystalline solid:",
+      "options": {
+        "a": "Cement",
+        "b": "Ceramics",
+        "c": "Concrete",
+        "d": "Coppe.r"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 123,
+      "subject": "Chemistry",
+      "question_text": "Number of unpaired electrons in boron in ground state is/are:",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 124,
+      "subject": "Chemistry",
+      "question_text": "Chlorination of benzene in the presence. of iron (III) chloride involves mechanism of:",
+      "options": {
+        "a": "Electrophilicddition",
+        "b": "Electrophilicubstitution",
+        "c": "Free radicalubstitution",
+        "d": "Free radical halogenation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 125,
+      "subject": "Chemistry",
+      "question_text": "The element with smallest value of ionization energy is",
+      "options": {
+        "a": "Li",
+        "b": "Al",
+        "c": "Ca",
+        "d": "Ba"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 126,
+      "subject": "Chemistry",
+      "question_text": "Carboxylic acid reacts with ammonia to form ammonium salts which on heating produces",
+      "options": {
+        "a": "Carbonates",
+        "b": "Alkane",
+        "c": "Ester",
+        "d": "Amide"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 127,
+      "subject": "Physics",
+      "question_text": "If P is the momentum of an object and m is its mass, then its kinetic energy is: 2",
+      "options": {
+        "a": "P/2m",
+        "b": "P /2m 2 2",
+        "c": "1/2 Pm",
+        "d": "1/2 P"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 128,
+      "subject": "Physics",
+      "question_text": "The electric field at a point due to two equal and opposite charges is 100 N/C. If the magnitude of each charge is doubled then the electric field at that point becomes:",
+      "options": {
+        "a": "50 N/C",
+        "b": "100 N/C",
+        "c": "200 N/C",
+        "d": "400 N/C"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 129,
+      "subject": "Physics",
+      "question_text": "If a plastic sheet of relative permittivity 2.5 is inserted between two point charges placed in vacuum, then the electrostatic force between them",
+      "options": {
+        "a": "Increasesy factorf 2.5",
+        "b": "Decreasesy factorf 2.5",
+        "c": "Increasesy factorf 5",
+        "d": "Decreasesy factorf 5"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 130,
+      "subject": "Physics",
+      "question_text": "After 3 half-lives, the remaining fraction of a radioactive sample is:",
+      "options": {
+        "a": "1/2",
+        "b": "1/4",
+        "c": "1/8",
+        "d": "1/16"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 131,
+      "subject": "Physics",
+      "question_text": "If the horizontal range of a projectile becomes half of its maximum possible horizontal range, the probable angle of projection is:",
+      "options": {
+        "a": "15ÃƒÂ¯Ã‚Â¿Ã‚Â½",
+        "b": "30ÃƒÂ¯Ã‚Â¿Ã‚Â½",
+        "c": "45ÃƒÂ¯Ã‚Â¿Ã‚Â½",
+        "d": "60ÃƒÂ¯Ã‚Â¿Ã‚Â½"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 132,
+      "subject": "Physics",
+      "question_text": "In an ideal transformer, if the primary voltage is doubled and the turns ramtio remains the same, what happens to the secondary current?",
+      "options": {
+        "a": "Doubles",
+        "b": "Halves",
+        "c": "Remainsheame",
+        "d": "Becomes fourimes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 133,
+      "subject": "Physics",
+      "question_text": "An angular displacement of 90ÃƒÂ¯Ã‚Â¿Ã‚Â½ is equal to:",
+      "options": {
+        "a": "One-fourth revolution",
+        "b": "One-third revolution",
+        "c": "One half revolution",
+        "d": "Oneomplete revolution"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 134,
+      "subject": "Physics",
+      "question_text": "The time in which half of the given numbeur of radioactive nuclei decay is known as",
+      "options": {
+        "a": "1/2 lifef radioactivelement",
+        "b": "2/3 lifef radioactivelement",
+        "c": "1/4 lifef radioactivelement",
+        "d": "2/5 lifef radioactivelement"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 135,
+      "subject": "Physics",
+      "question_text": "Earth receives large amounta of energy directly from:",
+      "options": {
+        "a": "Wind",
+        "b": "Water",
+        "c": "Sun",
+        "d": "Moon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 136,
+      "subject": "Physics",
+      "question_text": "A phase dmifference of 90ÃƒÂ¯Ã‚Â¿Ã‚Â½ is equal to:",
+      "options": {
+        "a": "n radians",
+        "b": "n/2 radians",
+        "c": "2n radians",
+        "d": "n/4 radians"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 137,
+      "subject": "Physics",
+      "question_text": "The reciprocal of the resistivity of a material is called its:",
+      "options": {
+        "a": "Impedance",
+        "b": "Conductivity",
+        "c": "Admittance",
+        "d": "Reactance"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 138,
+      "subject": "Physics",
+      "question_text": "The Balmer series of hydrogen spectrum appears in the",
+      "options": {
+        "a": "Infrared region",
+        "b": "Ultraviolet region",
+        "c": "X-ray region",
+        "d": "Visible region"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 139,
+      "subject": "Physics",
+      "question_text": "A ball is thrown into the air with certain velocity v making an angle n with horizontal. If air resistance is neglected, then at maximum height its velocity is:",
+      "options": {
+        "a": "Equalonitial velocity",
+        "b": "Halffnitial velocity",
+        "c": "Equalo zero",
+        "d": "Minimumut not zero"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 140,
+      "subject": "Physics",
+      "question_text": "A cannon is placed on a smooth surface. When it fires a shell, the cannon moves backward. This recoil occurs due to:",
+      "options": {
+        "a": "Lawfonservationfnergy",
+        "b": "Backwardhrustfheases",
+        "c": "Newton'shird lawfotion",
+        "d": "Newton's first lawfotion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 141,
+      "subject": "Physics",
+      "question_text": "If the surface charge density of an infinite sheet increases by 25%, the electric field intensity:",
+      "options": {
+        "a": "Increasesy 25%",
+        "b": "Increasesy 50%",
+        "c": "Decreasesy 25%",
+        "d": "Remainsheame"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 142,
+      "subject": "Physics",
+      "question_text": "An incompressible fluid flows through a pipe that becomes narrower in one section. The fluid speed increases in that region to maintain:",
+      "options": {
+        "a": "Constantressure",
+        "b": "Constantnergy",
+        "c": "Constantass flow rate",
+        "d": "Constant volume"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 143,
+      "subject": "Physics",
+      "question_text": "In a pipe of varying cross-section, as fluid enters the narrower region it exhibits:",
+      "options": {
+        "a": "High velocity, highressure",
+        "b": "High velocity, lowressure",
+        "c": "Low velocity, highressure",
+        "d": "Low velocity, lowressure"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 144,
+      "subject": "Physics",
+      "question_text": "The curved shape of an airplane wing causes air to move faster over the top surface. This leads to:",
+      "options": {
+        "a": "Greaterressurenheop",
+        "b": "Lowerressurenheop",
+        "c": "Equalressurenothides",
+        "d": "Zeroressurebovehe wing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 145,
+      "subject": "Physics",
+      "question_text": "The protons in the nucleus of an atom DO NOT exit due to",
+      "options": {
+        "a": "Electromagnetic force",
+        "b": "Gravitational force",
+        "c": "Weak nuclear force",
+        "d": "Strong nuclear force"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 146,
+      "subject": "Physics",
+      "question_text": "Mechanical waves cannot travel through outer space because they:",
+      "options": {
+        "a": "Have lowpeedn vacuum",
+        "b": "Dispersenpaceueo long wavelength",
+        "c": "Lose frequencynhebsencefir",
+        "d": "Loseransmission withoutnteractingarticles"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 147,
+      "subject": "Physics",
+      "question_text": "Terminal voltage of a cell equals its EMF only when:",
+      "options": {
+        "a": "Nourrent flows",
+        "b": "Currentsaximum",
+        "c": "Internal resistancesnfibnite",
+        "d": "Load resistances zero"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 148,
+      "subject": "Physics",
+      "question_text": "A loop moves tomward a stationary magnet. The induced current will:",
+      "options": {
+        "a": "Enhanceheotion",
+        "b": "Tryotophepproach",
+        "c": "Become zero",
+        "d": "Becomelternating"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 149,
+      "subject": "Physics",
+      "question_text": "The energy of a simple harmonic oscillation depends upon the",
+      "options": {
+        "a": "Frequency",
+        "b": "Timeeriod",
+        "c": "Wavelength",
+        "d": "Amplitude"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 150,
+      "subject": "Physics",
+      "question_text": "The wave that has the highest frequency & penetrating power is",
+      "options": {
+        "a": "X-rays",
+        "b": "Ultraviolet rays",
+        "c": "Gamma rays",
+        "d": "Microwaves"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 151,
+      "subject": "Physics",
+      "question_text": "According to first law of thermodynamics, when heat flows into a system and no work is done the internal energy of the system must",
+      "options": {
+        "a": "Increase",
+        "b": "Decrease",
+        "c": "Remainonstant",
+        "d": "Become zero"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 152,
+      "subject": "Physics",
+      "question_text": "If the length of the conductor is made 4 times its original length, its resistance becomes",
+      "options": {
+        "a": "Quarter",
+        "b": "Half",
+        "c": "Zero",
+        "d": "4imes"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 153,
+      "subject": "Physics",
+      "question_text": "The unit of temperature coefficient of resistivity is",
+      "options": {
+        "a": "1/C",
+        "b": "1/K",
+        "c": "1/A",
+        "d": "1/n"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 154,
+      "subject": "Physics",
+      "question_text": "The work done by the gravitational force on an object as it moves from a reference level to a higher point is:",
+      "options": {
+        "a": "Alwaysositive",
+        "b": "Always negative",
+        "c": "Zero",
+        "d": "Dependsnheathaken"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 155,
+      "subject": "Physics",
+      "question_text": "If two speakers emit sound at same frequency and phase, maximum loudness occurs when:",
+      "options": {
+        "a": "Pathifference = n/2",
+        "b": "Pathifference =",
+        "c": "Pathifference = n/4",
+        "d": "Pathifference = 3n/4"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 156,
+      "subject": "Physics",
+      "question_text": "When an object attains terminal velocity, its acceleration is: 2",
+      "options": {
+        "a": "9.8/s",
+        "b": "Zero 2 2",
+        "c": "1/s",
+        "d": "9.8/s"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 157,
+      "subject": "Physics",
+      "question_text": "A 0.5 kg ball moving at 6 m/s has kinetic energy",
+      "options": {
+        "a": "9 J",
+        "b": "18 J",
+        "c": "6 J",
+        "d": "e3 J"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 158,
+      "subject": "Physics",
+      "question_text": "A fluid is flowing through a tube. To undergo trandsition from laminar to turbulent flow its velocity must be:",
+      "options": {
+        "a": "Slightly lesshanritical velocity",
+        "b": "Equaloritical velocity",
+        "c": "Greaterhanritical velocity",
+        "d": "Increasingraduallyut lesshanritical velocity"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 159,
+      "subject": "Physics",
+      "question_text": "For two equal positive charges, tthe electric field is weakest:",
+      "options": {
+        "a": "Midwayetweenhem",
+        "b": "Alongheerpendicularisector",
+        "c": "Closeoitherharge",
+        "d": "Atnfinity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 160,
+      "subject": "Physics",
+      "question_text": "A projectile is launched in air with certain angle; its velocity is maximum at:",
+      "options": {
+        "a": "Pointfrojection",
+        "b": "Highestoint",
+        "c": "Between launchingnd highestoint",
+        "d": "Atlloints"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 161,
+      "subject": "Physics",
+      "question_text": "If the distance between two charges is halved and magnitude of charges are also doubled, then the force between these charges becomes:",
+      "options": {
+        "a": "Twoimes",
+        "b": "Fourimes",
+        "c": "Eightimes",
+        "d": "Sixteenimes"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 162,
+      "subject": "Physics",
+      "question_text": "If a body having mass m (2 kg) moving with 5 m/s approaches another mass m (3 kg) with speed of 1 1 2 m/s in same direction, relative speed of approach is 4 m/s. Relative speed of separation after collision will be:",
+      "options": {
+        "a": "4/s",
+        "b": "2/s",
+        "c": "6/s",
+        "d": "Dependsnasses"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 163,
+      "subject": "English",
+      "question_text": "Which of the following sentences has correct subject verb agreement?",
+      "options": {
+        "a": "The teacher give the students homework.",
+        "b": "The teacher gives the students homework.",
+        "c": "The teachers gives the student homework.",
+        "d": "The teachers given the student homework."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 164,
+      "subject": "English",
+      "question_text": "The keys were found _______ the drawer where you left them last week.",
+      "options": {
+        "a": "under",
+        "b": "in",
+        "c": "on",
+        "d": "beside"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 165,
+      "subject": "English",
+      "question_text": "Identify the sentence among the following which is punctuated correctly:",
+      "options": {
+        "a": "The teaching staff asked the principal what time the meeting would start.",
+        "b": "The teaching staff asked the principal: \"What time would the meeting start\"?",
+        "c": "The teaching staff asked the principal, \"What time would the meeting start?\"",
+        "d": "The teaching staff asked the principal; \"What time would the meeting start?\""
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 166,
+      "subject": "English",
+      "question_text": "\"She was elated when she got first position in exams.\" What is the meaning of \"elated\" in this sentence?",
+      "options": {
+        "a": "Disappointed",
+        "b": "Worried",
+        "c": "Excited",
+        "d": "Mad"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 167,
+      "subject": "English",
+      "question_text": "The board of directors expressed _______ disappointment with the financial results.",
+      "options": {
+        "a": "their",
+        "b": "its",
+        "c": "his or her",
+        "d": "one's"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 168,
+      "subject": "English",
+      "question_text": "It rained all night; _______, the roads were flooded in the morning.",
+      "options": {
+        "a": "similarly",
+        "b": "instead",
+        "c": "as a result",
+        "d": "in contrast"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 169,
+      "subject": "English",
+      "question_text": "The manager accepted the cabshier's _______ for coming late.",
+      "options": {
+        "a": "expalanation",
+        "b": "explaination",
+        "c": "explnasion",
+        "d": "explanation"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 170,
+      "subject": "English",
+      "question_text": "The writer has unearthed serious irregularities in the entire project. The word 'unearthed' in this sentence means",
+      "options": {
+        "a": "written",
+        "b": "mentioned",
+        "c": "exposed",
+        "d": "stated"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 171,
+      "subject": "English",
+      "question_text": "Identify the sentence with no spelling error:",
+      "options": {
+        "a": "Imtiaz invited me on a dinner party at restaurant.",
+        "b": "Imtiaz invited me on a diner party at restaurant.",
+        "c": "Imtiaz invited me on a dinner party at resturant.",
+        "d": "Imtiaz invited me on a dinnar party at restaurent."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 172,
+      "subject": "Logical Reasoning",
+      "question_text": "What will come next? 1, 4, 2, 5, 3, 6, 4, 7, ?",
+      "options": {
+        "a": "5",
+        "b": "6",
+        "c": "7",
+        "d": "8"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 173,
+      "subject": "Logical Reasoning",
+      "question_text": "All daffodils are plants. All plants are living things. Some living things are real. Conclusions: I. All daffodils are living things. II. Some living things are flowers. III. All daffodils are real. Which conclusions follow?",
+      "options": {
+        "a": "Only I",
+        "b": "Only Ind II",
+        "c": "Only IInd III",
+        "d": "All follow"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 174,
+      "subject": "Logical Reasoning",
+      "question_text": "One apple pie has 10 slices, and each apple pie feeds five people. Henry is a party with 200 people. How many slices of pie does he need?",
+      "options": {
+        "a": "200",
+        "b": "50",
+        "c": "400",
+        "d": "100"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 175,
+      "subject": "Logical Reasoning",
+      "question_text": "How many trees are in the orchard? Which of the statements below are needed to sufficiently answer this question? i. Ibrahim is a farmer and looks after half of the trees in the orchard. ii. 300 trees in the orchard are under Ibrahim's care.",
+      "options": {
+        "a": "isnough",
+        "b": "iisnough",
+        "c": "Bothndire needed",
+        "d": "Neither noroireufficient"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 176,
+      "subject": "Logical Reasoning",
+      "question_text": "P and Q are M's parents. M and N are siblings. Q is N's motherc. What is P to M?",
+      "options": {
+        "a": "Mother",
+        "b": "Fathe.r",
+        "c": "Sister",
+        "d": "Brother"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question_number": 177,
+      "subject": "Logical Reasoning",
+      "question_text": "Asad bought 50 packets of biscuits for the price of Rs. 500, whereas Anum bought 25 packets of chips i for the price of Rs. 1000. While comparing the prices of packets of biscuits and packet of chips, which of the u following statements is correct?",
+      "options": {
+        "a": "Pricef 4acketsfiscuitssqualohericef 1acketfhips",
+        "b": "Pricef 1acketfiscuitssqutalohericef 4acketsfhips",
+        "c": "Pricef 2acketsfiscuitssqualohericef 1acketfhips",
+        "d": "Pricef 1acketfisccuitssqualohericef 2acketsfhips"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question_number": 178,
+      "subject": "Logical Reasoning",
+      "question_text": "The virus spreads rapidly in the town. It infected the people - First day: 8, Second day: 16, Third day: 32. What will be thme number of people infected on the next day?",
+      "options": {
+        "a": "44eople",
+        "b": "56eople",
+        "c": "64eople",
+        "d": "74eople"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question_number": 179,
+      "subject": "Logical Reasoning",
+      "question_text": "Which of the following is a result of poor design that could cause an accident in the workplace?",
+      "options": {
+        "a": "Equipment failure",
+        "b": "Slipperyurfaces",
+        "c": "Insufficient lighting",
+        "d": "Unplanned workspace layout"
+      },
+      "correct_answer": "D"
+    },
+    {
+      "question_number": 180,
+      "subject": "Logical Reasoning",
+      "question_text": "Which of the following is the main cause of accidents involving equipment?",
+      "options": {
+        "a": "Overconfidence",
+        "b": "Insufficientaintenance",
+        "c": "Fatigue",
+        "d": "Poorraining"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

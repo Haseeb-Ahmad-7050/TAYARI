@@ -1,0 +1,49 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(57deg, #046bd3 0%, #02376d 50%, #0357ab 91%);
+}
+
+/* A single soft light blob drifts across the gradient using transform only
+   (GPU-composited, no layout/paint per frame) to fake a "moving gradient"
+   cheaply — no video, no canvas, no per-frame JS. */
+.loading-screen__glow {
+  position: absolute;
+  width: 70vmax;
+  height: 70vmax;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(70, 150, 230, 0.55), transparent 65%);
+  will-change: transform;
+  animation: drift 7s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  0% {
+    transform: translate(-20vw, -15vh) scale(1);
+  }
+  100% {
+    transform: translate(20vw, 15vh) scale(1.15);
+  }
+}
+
+.loading-screen__logo {
+  position: relative;
+  margin: 0;
+  z-index: 1;
+  font-family: var(--font-logo);
+  font-weight: 400;
+  font-size: clamp(44px, 9vw, 96px);
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-screen__glow {
+    animation: none;
+  }
+}

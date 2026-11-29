@@ -1,0 +1,131 @@
+.past-paper-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0 16px;
+  border-bottom: 1px solid var(--color-border);
+  margin: 0 -32px 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.past-paper-header__content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  min-width: 0;
+}
+
+.past-paper-header__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.past-paper-header__title {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.past-paper-header__subtitle {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.past-paper-header__actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.past-paper-viewer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 600px;
+}
+
+.pdf-container {
+  flex: 1;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.pdf-iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 700px;
+  border: none;
+  background: white;
+}
+
+.past-paper-footer {
+  padding: 20px 0 0;
+  border-top: 1px solid var(--color-border);
+  margin: 24px -32px -32px;
+}
+
+.past-paper-footer__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn--icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn__icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 860px) {
+  .past-paper-header {
+    margin: 0 -20px 20px;
+    padding: 16px 0 12px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .past-paper-header__content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .past-paper-header__actions {
+    justify-content: flex-start;
+  }
+
+  .past-paper-footer {
+    margin: 20px -20px -20px;
+  }
+
+  .past-paper-footer__actions {
+    flex-direction: column;
+  }
+
+  .past-paper-footer__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .past-paper-header__title {
+    font-size: 20px;
+  }
+
+  .pdf-iframe {
+    min-height: 500px;
+  }
+}

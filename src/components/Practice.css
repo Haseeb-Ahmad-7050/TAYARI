@@ -1,0 +1,39 @@
+.practice-form {
+  max-width: 460px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.practice-form__row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.practice-form__row label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.practice-form__row select {
+  height: 37px;
+  padding: 0 14px;
+  border-radius: 7.5px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.practice-form__row select:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+.practice-form__start {
+  margin-top: 8px;
+  height: 46px;
+}
