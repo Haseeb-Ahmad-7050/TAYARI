@@ -1,0 +1,47 @@
+# Deployment 4: Adminer, a web page for looking inside the database
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: adminer
+  namespace: tayari
+spec:
+  progressDeadlineSeconds: 1800
+  replicas: 1
+  selector:
+    matchLabels:
+      app: adminer
+  template:
+    metadata:
+      labels:
+        app: adminer
+        db-access: "true"
+    spec:
+      containers:
+        - name: adminer
+          image: adminer:4
+          env:
+            - name: ADMINER_DEFAULT_SERVER
+              valueFrom:
+                configMapKeyRef: { name: tayari-config, key: DB_HOST }
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            tcpSocket: { port: 8080 }
+            periodSeconds: 5
+          resources:
+            requests: { cpu: 25m, memory: 32Mi }
+            limits: { cpu: 200m, memory: 128Mi }
+---
+# NodePort: opens a port on the node itself
+apiVersion: v1
+kind: Service
+metadata:
+  name: adminer
+  namespace: tayari
+spec:
+  type: NodePort
+  selector:
+    app: adminer
+  ports:
+    - port: 8080
+      nodePort: 30081

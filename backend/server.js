@@ -2,10 +2,18 @@
 import { randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
 import express from "express";
 import pg from "pg";
+import { createClient } from "redis";
 import { getDashboardDataForExam } from "./src/data/dashboard.js";
 
 const db = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 const app = express();
+
+// The cache is optional: without REDIS_URL, or if Redis is down, the app still works.
+const cache = process.env.REDIS_URL
+  ? createClient({ url: process.env.REDIS_URL, disableOfflineQueue: true })
+  : null;
+cache?.on("error", (err) => console.error("Cache:", err.message));
+cache?.connect().catch(() => {});
 app.use(express.json());
 
 await db.query(`CREATE TABLE IF NOT EXISTS users (
@@ -25,9 +33,15 @@ app.get("/api/health", safe(async (_req, res) => {
   res.json({ status: "ok", database: "connected" });
 }));
 
-app.get("/api/dashboard", (req, res) => {
-  res.json(getDashboardDataForExam(req.query.exam));
-});
+app.get("/api/dashboard", safe(async (req, res) => {
+  const key = `dashboard:${String(req.query.exam ?? "MDCAT").slice(0, 20)}`;
+  const saved = await cache?.get(key).catch(() => null);
+  res.set("X-Cache", saved ? "HIT" : "MISS").type("json");
+  if (saved) return res.send(saved);
+  const data = JSON.stringify(getDashboardDataForExam(req.query.exam));
+  await cache?.set(key, data, { EX: 60 }).catch(() => {});
+  res.send(data);
+}));
 
 app.post("/api/auth/signup", safe(async (req, res) => {
   const { fullName, email, password } = req.body ?? {};

@@ -1,0 +1,75 @@
+# Storage for the backups
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: backups
+  namespace: tayari
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 1Gi
+---
+# CronJob: saves a copy of the database every night at 2:00
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: database-backup
+  namespace: tayari
+spec:
+  schedule: "0 2 * * *"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 2
+  jobTemplate:
+    spec:
+      backoffLimit: 2
+      template:
+        metadata:
+          labels:
+            app: database-backup
+            db-access: "true"
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: backup
+              image: postgres:16-alpine
+              command:
+                - sh
+                - -c
+                - pg_dump -h $DB_HOST -U $DB_USER $DB_NAME > /backups/tayari.sql && ls -l /backups && echo Backup finished
+              envFrom:
+                - configMapRef: { name: tayari-config }
+              env:
+                - name: PGPASSWORD
+                  valueFrom:
+                    secretKeyRef: { name: tayari-secret, key: DB_PASSWORD }
+              volumeMounts:
+                - name: backups
+                  mountPath: /backups
+          volumes:
+            - name: backups
+              persistentVolumeClaim:
+                claimName: backups
+---
+# DaemonSet: runs one small pod on every node, here to log free memory
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: node-monitor
+  namespace: tayari
+spec:
+  selector:
+    matchLabels:
+      app: node-monitor
+  template:
+    metadata:
+      labels:
+        app: node-monitor
+    spec:
+      containers:
+        - name: monitor
+          image: redis:7-alpine
+          command: ["sh", "-c", "while true; do date; free -m; sleep 60; done"]
+          resources:
+            requests: { cpu: 5m, memory: 8Mi }
+            limits: { cpu: 50m, memory: 16Mi }

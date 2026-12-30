@@ -1,0 +1,41 @@
+# Deployment 1: Redis keeps dashboard answers in memory for 60 seconds
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cache
+  namespace: tayari
+spec:
+  progressDeadlineSeconds: 1800
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cache
+  template:
+    metadata:
+      labels:
+        app: cache
+    spec:
+      containers:
+        - name: redis
+          image: redis:7-alpine
+          args: ["--maxmemory", "32mb", "--maxmemory-policy", "allkeys-lru", "--save", ""]
+          ports:
+            - containerPort: 6379
+          readinessProbe:
+            tcpSocket: { port: 6379 }
+            periodSeconds: 5
+          resources:
+            requests: { cpu: 25m, memory: 32Mi }
+            limits: { cpu: 200m, memory: 64Mi }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: cache
+  namespace: tayari
+spec:
+  type: ClusterIP
+  selector:
+    app: cache
+  ports:
+    - port: 6379

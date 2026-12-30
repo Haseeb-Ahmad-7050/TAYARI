@@ -1,0 +1,11 @@
+# Normal settings. The password is in a Secret, not here.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: tayari-config
+  namespace: tayari
+data:
+  DB_HOST: database
+  DB_NAME: tayari
+  DB_USER: tayari
+  REDIS_URL: redis://cache:6379

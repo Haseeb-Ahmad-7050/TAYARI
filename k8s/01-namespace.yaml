@@ -1,0 +1,17 @@
+# A separate room in the cluster for this project
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: tayari
+---
+# Limit on how much this room may hold
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: tayari-quota
+  namespace: tayari
+spec:
+  hard:
+    pods: "30"
+    services: "10"
+    persistentvolumeclaims: "5"
