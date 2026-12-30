@@ -1,0 +1,52 @@
+name: Docker Pipeline
+
+on:
+  push:
+    branches: [main, docker-compose]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  docker:
+    name: Build, test and publish
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Build the images
+        run: docker compose build
+
+      - name: Start all containers
+        run: docker compose up -d --wait
+
+      - name: Show running containers
+        run: docker compose ps
+
+      - name: Test the website, backend and database
+        run: |
+          curl -fsS http://localhost:8088/ | grep -i "tayari"
+          curl -fsS http://localhost:8088/api/health
+          curl -fsS -X POST http://localhost:8088/api/auth/signup \
+            -H "Content-Type: application/json" \
+            -d '{"fullName":"Test User","email":"test@example.com","password":"password123"}'
+          docker compose exec -T database psql -U tayari -c "SELECT id, name, email FROM users;"
+
+      - name: Show logs if something failed
+        if: failure()
+        run: docker compose logs
+
+      - name: Publish the images to GitHub Packages
+        if: github.event_name != 'pull_request'
+        run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker compose push frontend backend
+
+      - name: Stop everything
+        if: always()
+        run: docker compose down -v

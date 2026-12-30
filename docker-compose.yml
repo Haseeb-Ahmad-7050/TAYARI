@@ -1,0 +1,42 @@
+name: tayari
+
+services:
+  database:                       # container 1: PostgreSQL
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: tayari
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-tayari123}
+      POSTGRES_DB: tayari
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U tayari"]
+      interval: 5s
+      retries: 20
+
+  backend:                        # container 2: Node.js API
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: ghcr.io/haseeb-ahmad-7050/tayari-backend:latest
+    environment:
+      DATABASE_URL: postgres://tayari:${DB_PASSWORD:-tayari123}@database:5432/tayari
+    depends_on:
+      database:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:5000/api/health"]
+      interval: 5s
+      retries: 20
+
+  frontend:                       # container 3: React app on nginx
+    build: .
+    image: ghcr.io/haseeb-ahmad-7050/tayari-frontend:latest
+    ports:
+      - "8088:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  db-data:
